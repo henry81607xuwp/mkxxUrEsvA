@@ -1,0 +1,21 @@
+```python
+import random
+
+words = ["apple", "banana", "orange", "grape", "kiwi"]
+random_word = random.choice(words)
+print("Random word: ", random_word)
+
+numbers = [1, 2, 3, 4, 5]
+random_number = random.choice(numbers)
+print("Random number: ", random_number)
+
+colors = ["red", "blue", "green", "yellow", "purple"]
+random_color = random.choice(colors)
+print("Random color: ", random_color)
+
+dice_roll = random.randint(1, 6)
+print("You rolled a", dice_roll)
+
+random.shuffle(words)
+print("Shuffled words: ", words)
+```
